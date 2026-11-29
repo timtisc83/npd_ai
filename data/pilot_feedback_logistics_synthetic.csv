@@ -1,0 +1,101 @@
+id,role,tenure_months,rating_1to5,text
+SYN-LOG-001,Kommissionierung,48,2,"Im lauten Gang geht der Summer unter; ich brauche ein Signal, das sichtbar bleibt."
+SYN-LOG-002,Staplerfahrerin,12,3,Mit beladener Palette sehe ich den Bereich direkt vor dem Wagen kaum. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-003,Lagerkoordination,96,2,Das Modul warnt an jeder Regalstrebe. Nach einigen Fehlalarmen wird es ignoriert. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-004,Schichtleitung,6,4,"Die Status-LED ist im Gang gut sichtbar, auch wenn man seitlich herankommt. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-005,Arbeitsschutz,36,3,"Bei Schichtwechseln muss klar sein, ob der Wagen und die Warnung betriebsbereit sind. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-006,Kommissionierung,6,2,"Wenn die Einstellung nach jeder Uebergabe manuell angepasst werden muss, macht es niemand."
+SYN-LOG-007,Staplerfahrerin,144,4,Bei langsamer Fahrt in einer Kreuzung hat mich die Warnung rechtzeitig auf eine Person aufmerksam gemacht. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-008,Lagerkoordination,24,3,Folien und Staub verschmutzen den Sensor; die Reichweite schwankt dann. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-009,Schichtleitung,36,1,"Der Alarm ging bei einem leeren Gang los, waehrend der Stapler vorbeifuhr. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-010,Arbeitsschutz,96,4,"Ein einfacher Funktionstest vor Schichtbeginn waere fuer das Team gut. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-011,Kommissionierung,24,2,"Im lauten Gang geht der Summer unter; ich brauche ein Signal, das sichtbar bleibt."
+SYN-LOG-012,Staplerfahrerin,48,3,Mit beladener Palette sehe ich den Bereich direkt vor dem Wagen kaum. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-013,Lagerkoordination,48,2,Das Modul warnt an jeder Regalstrebe. Nach einigen Fehlalarmen wird es ignoriert. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-014,Schichtleitung,18,4,"Die Status-LED ist im Gang gut sichtbar, auch wenn man seitlich herankommt. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-015,Arbeitsschutz,6,3,"Bei Schichtwechseln muss klar sein, ob der Wagen und die Warnung betriebsbereit sind. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-016,Kommissionierung,6,2,"Wenn die Einstellung nach jeder Uebergabe manuell angepasst werden muss, macht es niemand."
+SYN-LOG-017,Staplerfahrerin,36,4,Bei langsamer Fahrt in einer Kreuzung hat mich die Warnung rechtzeitig auf eine Person aufmerksam gemacht. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-018,Lagerkoordination,144,3,Folien und Staub verschmutzen den Sensor; die Reichweite schwankt dann. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-019,Schichtleitung,144,1,"Der Alarm ging bei einem leeren Gang los, waehrend der Stapler vorbeifuhr. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-020,Arbeitsschutz,6,4,"Ein einfacher Funktionstest vor Schichtbeginn waere fuer das Team gut. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-021,Kommissionierung,36,2,"Im lauten Gang geht der Summer unter; ich brauche ein Signal, das sichtbar bleibt."
+SYN-LOG-022,Staplerfahrerin,72,3,Mit beladener Palette sehe ich den Bereich direkt vor dem Wagen kaum. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-023,Lagerkoordination,144,2,Das Modul warnt an jeder Regalstrebe. Nach einigen Fehlalarmen wird es ignoriert. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-024,Schichtleitung,24,4,"Die Status-LED ist im Gang gut sichtbar, auch wenn man seitlich herankommt. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-025,Arbeitsschutz,96,3,"Bei Schichtwechseln muss klar sein, ob der Wagen und die Warnung betriebsbereit sind. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-026,Kommissionierung,12,2,"Wenn die Einstellung nach jeder Uebergabe manuell angepasst werden muss, macht es niemand."
+SYN-LOG-027,Staplerfahrerin,18,4,Bei langsamer Fahrt in einer Kreuzung hat mich die Warnung rechtzeitig auf eine Person aufmerksam gemacht. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-028,Lagerkoordination,48,3,Folien und Staub verschmutzen den Sensor; die Reichweite schwankt dann. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-029,Schichtleitung,72,1,"Der Alarm ging bei einem leeren Gang los, waehrend der Stapler vorbeifuhr. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-030,Arbeitsschutz,48,4,"Ein einfacher Funktionstest vor Schichtbeginn waere fuer das Team gut. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-031,Kommissionierung,36,2,"Im lauten Gang geht der Summer unter; ich brauche ein Signal, das sichtbar bleibt."
+SYN-LOG-032,Staplerfahrerin,96,3,Mit beladener Palette sehe ich den Bereich direkt vor dem Wagen kaum. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-033,Lagerkoordination,6,2,Das Modul warnt an jeder Regalstrebe. Nach einigen Fehlalarmen wird es ignoriert. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-034,Schichtleitung,144,4,"Die Status-LED ist im Gang gut sichtbar, auch wenn man seitlich herankommt. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-035,Arbeitsschutz,72,3,"Bei Schichtwechseln muss klar sein, ob der Wagen und die Warnung betriebsbereit sind. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-036,Kommissionierung,72,2,"Wenn die Einstellung nach jeder Uebergabe manuell angepasst werden muss, macht es niemand."
+SYN-LOG-037,Staplerfahrerin,18,4,Bei langsamer Fahrt in einer Kreuzung hat mich die Warnung rechtzeitig auf eine Person aufmerksam gemacht. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-038,Lagerkoordination,24,3,Folien und Staub verschmutzen den Sensor; die Reichweite schwankt dann. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-039,Schichtleitung,72,1,"Der Alarm ging bei einem leeren Gang los, waehrend der Stapler vorbeifuhr. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-040,Arbeitsschutz,144,4,"Ein einfacher Funktionstest vor Schichtbeginn waere fuer das Team gut. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-041,Kommissionierung,36,2,"Im lauten Gang geht der Summer unter; ich brauche ein Signal, das sichtbar bleibt."
+SYN-LOG-042,Staplerfahrerin,72,3,Mit beladener Palette sehe ich den Bereich direkt vor dem Wagen kaum. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-043,Lagerkoordination,6,2,Das Modul warnt an jeder Regalstrebe. Nach einigen Fehlalarmen wird es ignoriert. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-044,Schichtleitung,48,4,"Die Status-LED ist im Gang gut sichtbar, auch wenn man seitlich herankommt. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-045,Arbeitsschutz,36,3,"Bei Schichtwechseln muss klar sein, ob der Wagen und die Warnung betriebsbereit sind. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-046,Kommissionierung,96,2,"Wenn die Einstellung nach jeder Uebergabe manuell angepasst werden muss, macht es niemand."
+SYN-LOG-047,Staplerfahrerin,24,4,Bei langsamer Fahrt in einer Kreuzung hat mich die Warnung rechtzeitig auf eine Person aufmerksam gemacht. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-048,Lagerkoordination,120,3,Folien und Staub verschmutzen den Sensor; die Reichweite schwankt dann. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-049,Schichtleitung,12,1,"Der Alarm ging bei einem leeren Gang los, waehrend der Stapler vorbeifuhr. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-050,Arbeitsschutz,6,4,"Ein einfacher Funktionstest vor Schichtbeginn waere fuer das Team gut. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-051,Kommissionierung,24,2,"Im lauten Gang geht der Summer unter; ich brauche ein Signal, das sichtbar bleibt."
+SYN-LOG-052,Staplerfahrerin,72,3,Mit beladener Palette sehe ich den Bereich direkt vor dem Wagen kaum. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-053,Lagerkoordination,12,2,Das Modul warnt an jeder Regalstrebe. Nach einigen Fehlalarmen wird es ignoriert. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-054,Schichtleitung,72,4,"Die Status-LED ist im Gang gut sichtbar, auch wenn man seitlich herankommt. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-055,Arbeitsschutz,96,3,"Bei Schichtwechseln muss klar sein, ob der Wagen und die Warnung betriebsbereit sind. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-056,Kommissionierung,144,2,"Wenn die Einstellung nach jeder Uebergabe manuell angepasst werden muss, macht es niemand."
+SYN-LOG-057,Staplerfahrerin,72,4,Bei langsamer Fahrt in einer Kreuzung hat mich die Warnung rechtzeitig auf eine Person aufmerksam gemacht. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-058,Lagerkoordination,120,3,Folien und Staub verschmutzen den Sensor; die Reichweite schwankt dann. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-059,Schichtleitung,24,1,"Der Alarm ging bei einem leeren Gang los, waehrend der Stapler vorbeifuhr. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-060,Arbeitsschutz,144,4,"Ein einfacher Funktionstest vor Schichtbeginn waere fuer das Team gut. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-061,Kommissionierung,6,2,"Im lauten Gang geht der Summer unter; ich brauche ein Signal, das sichtbar bleibt."
+SYN-LOG-062,Staplerfahrerin,24,3,Mit beladener Palette sehe ich den Bereich direkt vor dem Wagen kaum. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-063,Lagerkoordination,12,2,Das Modul warnt an jeder Regalstrebe. Nach einigen Fehlalarmen wird es ignoriert. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-064,Schichtleitung,72,4,"Die Status-LED ist im Gang gut sichtbar, auch wenn man seitlich herankommt. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-065,Arbeitsschutz,18,3,"Bei Schichtwechseln muss klar sein, ob der Wagen und die Warnung betriebsbereit sind. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-066,Kommissionierung,120,2,"Wenn die Einstellung nach jeder Uebergabe manuell angepasst werden muss, macht es niemand."
+SYN-LOG-067,Staplerfahrerin,18,4,Bei langsamer Fahrt in einer Kreuzung hat mich die Warnung rechtzeitig auf eine Person aufmerksam gemacht. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-068,Lagerkoordination,96,3,Folien und Staub verschmutzen den Sensor; die Reichweite schwankt dann. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-069,Schichtleitung,96,1,"Der Alarm ging bei einem leeren Gang los, waehrend der Stapler vorbeifuhr. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-070,Arbeitsschutz,36,4,"Ein einfacher Funktionstest vor Schichtbeginn waere fuer das Team gut. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-071,Kommissionierung,120,2,"Im lauten Gang geht der Summer unter; ich brauche ein Signal, das sichtbar bleibt."
+SYN-LOG-072,Staplerfahrerin,48,3,Mit beladener Palette sehe ich den Bereich direkt vor dem Wagen kaum. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-073,Lagerkoordination,36,2,Das Modul warnt an jeder Regalstrebe. Nach einigen Fehlalarmen wird es ignoriert. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-074,Schichtleitung,48,4,"Die Status-LED ist im Gang gut sichtbar, auch wenn man seitlich herankommt. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-075,Arbeitsschutz,18,3,"Bei Schichtwechseln muss klar sein, ob der Wagen und die Warnung betriebsbereit sind. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-076,Kommissionierung,96,2,"Wenn die Einstellung nach jeder Uebergabe manuell angepasst werden muss, macht es niemand."
+SYN-LOG-077,Staplerfahrerin,72,4,Bei langsamer Fahrt in einer Kreuzung hat mich die Warnung rechtzeitig auf eine Person aufmerksam gemacht. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-078,Lagerkoordination,18,3,Folien und Staub verschmutzen den Sensor; die Reichweite schwankt dann. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-079,Schichtleitung,96,1,"Der Alarm ging bei einem leeren Gang los, waehrend der Stapler vorbeifuhr. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-080,Arbeitsschutz,12,4,"Ein einfacher Funktionstest vor Schichtbeginn waere fuer das Team gut. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-081,Kommissionierung,144,2,"Im lauten Gang geht der Summer unter; ich brauche ein Signal, das sichtbar bleibt."
+SYN-LOG-082,Staplerfahrerin,12,3,Mit beladener Palette sehe ich den Bereich direkt vor dem Wagen kaum. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-083,Lagerkoordination,120,2,Das Modul warnt an jeder Regalstrebe. Nach einigen Fehlalarmen wird es ignoriert. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-084,Schichtleitung,120,4,"Die Status-LED ist im Gang gut sichtbar, auch wenn man seitlich herankommt. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-085,Arbeitsschutz,24,3,"Bei Schichtwechseln muss klar sein, ob der Wagen und die Warnung betriebsbereit sind. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-086,Kommissionierung,48,2,"Wenn die Einstellung nach jeder Uebergabe manuell angepasst werden muss, macht es niemand."
+SYN-LOG-087,Staplerfahrerin,12,4,Bei langsamer Fahrt in einer Kreuzung hat mich die Warnung rechtzeitig auf eine Person aufmerksam gemacht. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-088,Lagerkoordination,24,3,Folien und Staub verschmutzen den Sensor; die Reichweite schwankt dann. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-089,Schichtleitung,48,1,"Der Alarm ging bei einem leeren Gang los, waehrend der Stapler vorbeifuhr. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-090,Arbeitsschutz,6,4,"Ein einfacher Funktionstest vor Schichtbeginn waere fuer das Team gut. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-091,Kommissionierung,6,2,"Im lauten Gang geht der Summer unter; ich brauche ein Signal, das sichtbar bleibt."
+SYN-LOG-092,Staplerfahrerin,96,3,Mit beladener Palette sehe ich den Bereich direkt vor dem Wagen kaum. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-093,Lagerkoordination,48,2,Das Modul warnt an jeder Regalstrebe. Nach einigen Fehlalarmen wird es ignoriert. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-094,Schichtleitung,48,4,"Die Status-LED ist im Gang gut sichtbar, auch wenn man seitlich herankommt. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-095,Arbeitsschutz,120,3,"Bei Schichtwechseln muss klar sein, ob der Wagen und die Warnung betriebsbereit sind. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-LOG-096,Kommissionierung,96,2,"Wenn die Einstellung nach jeder Uebergabe manuell angepasst werden muss, macht es niemand."
+SYN-LOG-097,Staplerfahrerin,96,4,Bei langsamer Fahrt in einer Kreuzung hat mich die Warnung rechtzeitig auf eine Person aufmerksam gemacht. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-LOG-098,Lagerkoordination,48,3,Folien und Staub verschmutzen den Sensor; die Reichweite schwankt dann. Das wurde im Team mehrfach angesprochen.
+SYN-LOG-099,Schichtleitung,120,1,"Der Alarm ging bei einem leeren Gang los, waehrend der Stapler vorbeifuhr. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-LOG-100,Arbeitsschutz,24,4,"Ein einfacher Funktionstest vor Schichtbeginn waere fuer das Team gut. Wir brauchen eine einfache, nachvollziehbare Loesung."
