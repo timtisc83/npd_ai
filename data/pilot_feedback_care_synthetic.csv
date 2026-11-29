@@ -1,0 +1,101 @@
+id,role,tenure_months,rating_1to5,text
+SYN-CAR-001,Pflegefachkraft,12,2,Der Summer ist nachts zu laut. Wir haben das Modul in zwei Zimmern wieder abgenommen.
+SYN-CAR-002,Servicekraft,24,4,Am Tag ist die optische Warnung gut sichtbar und nicht aufdringlich. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-003,Reinigung,36,2,"Wir haben in der App nach einem Ruhemodus gesucht, aber vor jeder Fahrt stellt das niemand zuverlaessig um. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-004,Stationskoordination,36,3,Das Verhalten sollte sich automatisch an die Umgebung anpassen; manuelle Profile werden vergessen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-005,Medizingeraete-Service,72,3,"Die Befestigung am Wagen haelt, aber der Sensor muss vor Abdeckung geschuetzt werden. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-006,Pflegefachkraft,24,2,"Ein staendiges Piepen wird im Alltag ausgeblendet, auch wenn es gut gemeint ist."
+SYN-CAR-007,Servicekraft,120,4,Die rote Anzeige ist im Flur aus dem Augenwinkel zu sehen. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-008,Reinigung,24,3,"Nach dem Wischen muss sofort klar sein, ob das System noch aktiv ist. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-009,Stationskoordination,120,2,Ein Fehlalarm neben dem Bett sorgt fuer Unruhe und belastet die Nachtschicht. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-010,Medizingeraete-Service,144,4,"Ein kurzer Selbsttest beim Einschalten wuerde die Uebergabe zwischen Schichten erleichtern. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-011,Pflegefachkraft,24,2,Der Summer ist nachts zu laut. Wir haben das Modul in zwei Zimmern wieder abgenommen.
+SYN-CAR-012,Servicekraft,6,4,Am Tag ist die optische Warnung gut sichtbar und nicht aufdringlich. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-013,Reinigung,12,2,"Wir haben in der App nach einem Ruhemodus gesucht, aber vor jeder Fahrt stellt das niemand zuverlaessig um. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-014,Stationskoordination,144,3,Das Verhalten sollte sich automatisch an die Umgebung anpassen; manuelle Profile werden vergessen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-015,Medizingeraete-Service,72,3,"Die Befestigung am Wagen haelt, aber der Sensor muss vor Abdeckung geschuetzt werden. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-016,Pflegefachkraft,36,2,"Ein staendiges Piepen wird im Alltag ausgeblendet, auch wenn es gut gemeint ist."
+SYN-CAR-017,Servicekraft,36,4,Die rote Anzeige ist im Flur aus dem Augenwinkel zu sehen. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-018,Reinigung,144,3,"Nach dem Wischen muss sofort klar sein, ob das System noch aktiv ist. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-019,Stationskoordination,72,2,Ein Fehlalarm neben dem Bett sorgt fuer Unruhe und belastet die Nachtschicht. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-020,Medizingeraete-Service,120,4,"Ein kurzer Selbsttest beim Einschalten wuerde die Uebergabe zwischen Schichten erleichtern. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-021,Pflegefachkraft,72,2,Der Summer ist nachts zu laut. Wir haben das Modul in zwei Zimmern wieder abgenommen.
+SYN-CAR-022,Servicekraft,12,4,Am Tag ist die optische Warnung gut sichtbar und nicht aufdringlich. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-023,Reinigung,48,2,"Wir haben in der App nach einem Ruhemodus gesucht, aber vor jeder Fahrt stellt das niemand zuverlaessig um. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-024,Stationskoordination,48,3,Das Verhalten sollte sich automatisch an die Umgebung anpassen; manuelle Profile werden vergessen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-025,Medizingeraete-Service,24,3,"Die Befestigung am Wagen haelt, aber der Sensor muss vor Abdeckung geschuetzt werden. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-026,Pflegefachkraft,144,2,"Ein staendiges Piepen wird im Alltag ausgeblendet, auch wenn es gut gemeint ist."
+SYN-CAR-027,Servicekraft,24,4,Die rote Anzeige ist im Flur aus dem Augenwinkel zu sehen. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-028,Reinigung,24,3,"Nach dem Wischen muss sofort klar sein, ob das System noch aktiv ist. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-029,Stationskoordination,12,2,Ein Fehlalarm neben dem Bett sorgt fuer Unruhe und belastet die Nachtschicht. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-030,Medizingeraete-Service,12,4,"Ein kurzer Selbsttest beim Einschalten wuerde die Uebergabe zwischen Schichten erleichtern. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-031,Pflegefachkraft,144,2,Der Summer ist nachts zu laut. Wir haben das Modul in zwei Zimmern wieder abgenommen.
+SYN-CAR-032,Servicekraft,12,4,Am Tag ist die optische Warnung gut sichtbar und nicht aufdringlich. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-033,Reinigung,144,2,"Wir haben in der App nach einem Ruhemodus gesucht, aber vor jeder Fahrt stellt das niemand zuverlaessig um. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-034,Stationskoordination,24,3,Das Verhalten sollte sich automatisch an die Umgebung anpassen; manuelle Profile werden vergessen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-035,Medizingeraete-Service,12,3,"Die Befestigung am Wagen haelt, aber der Sensor muss vor Abdeckung geschuetzt werden. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-036,Pflegefachkraft,144,2,"Ein staendiges Piepen wird im Alltag ausgeblendet, auch wenn es gut gemeint ist."
+SYN-CAR-037,Servicekraft,72,4,Die rote Anzeige ist im Flur aus dem Augenwinkel zu sehen. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-038,Reinigung,6,3,"Nach dem Wischen muss sofort klar sein, ob das System noch aktiv ist. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-039,Stationskoordination,96,2,Ein Fehlalarm neben dem Bett sorgt fuer Unruhe und belastet die Nachtschicht. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-040,Medizingeraete-Service,72,4,"Ein kurzer Selbsttest beim Einschalten wuerde die Uebergabe zwischen Schichten erleichtern. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-041,Pflegefachkraft,48,2,Der Summer ist nachts zu laut. Wir haben das Modul in zwei Zimmern wieder abgenommen.
+SYN-CAR-042,Servicekraft,18,4,Am Tag ist die optische Warnung gut sichtbar und nicht aufdringlich. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-043,Reinigung,36,2,"Wir haben in der App nach einem Ruhemodus gesucht, aber vor jeder Fahrt stellt das niemand zuverlaessig um. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-044,Stationskoordination,24,3,Das Verhalten sollte sich automatisch an die Umgebung anpassen; manuelle Profile werden vergessen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-045,Medizingeraete-Service,120,3,"Die Befestigung am Wagen haelt, aber der Sensor muss vor Abdeckung geschuetzt werden. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-046,Pflegefachkraft,120,2,"Ein staendiges Piepen wird im Alltag ausgeblendet, auch wenn es gut gemeint ist."
+SYN-CAR-047,Servicekraft,6,4,Die rote Anzeige ist im Flur aus dem Augenwinkel zu sehen. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-048,Reinigung,120,3,"Nach dem Wischen muss sofort klar sein, ob das System noch aktiv ist. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-049,Stationskoordination,36,2,Ein Fehlalarm neben dem Bett sorgt fuer Unruhe und belastet die Nachtschicht. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-050,Medizingeraete-Service,96,4,"Ein kurzer Selbsttest beim Einschalten wuerde die Uebergabe zwischen Schichten erleichtern. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-051,Pflegefachkraft,72,2,Der Summer ist nachts zu laut. Wir haben das Modul in zwei Zimmern wieder abgenommen.
+SYN-CAR-052,Servicekraft,18,4,Am Tag ist die optische Warnung gut sichtbar und nicht aufdringlich. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-053,Reinigung,96,2,"Wir haben in der App nach einem Ruhemodus gesucht, aber vor jeder Fahrt stellt das niemand zuverlaessig um. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-054,Stationskoordination,6,3,Das Verhalten sollte sich automatisch an die Umgebung anpassen; manuelle Profile werden vergessen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-055,Medizingeraete-Service,36,3,"Die Befestigung am Wagen haelt, aber der Sensor muss vor Abdeckung geschuetzt werden. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-056,Pflegefachkraft,6,2,"Ein staendiges Piepen wird im Alltag ausgeblendet, auch wenn es gut gemeint ist."
+SYN-CAR-057,Servicekraft,12,4,Die rote Anzeige ist im Flur aus dem Augenwinkel zu sehen. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-058,Reinigung,12,3,"Nach dem Wischen muss sofort klar sein, ob das System noch aktiv ist. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-059,Stationskoordination,48,2,Ein Fehlalarm neben dem Bett sorgt fuer Unruhe und belastet die Nachtschicht. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-060,Medizingeraete-Service,36,4,"Ein kurzer Selbsttest beim Einschalten wuerde die Uebergabe zwischen Schichten erleichtern. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-061,Pflegefachkraft,18,2,Der Summer ist nachts zu laut. Wir haben das Modul in zwei Zimmern wieder abgenommen.
+SYN-CAR-062,Servicekraft,48,4,Am Tag ist die optische Warnung gut sichtbar und nicht aufdringlich. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-063,Reinigung,72,2,"Wir haben in der App nach einem Ruhemodus gesucht, aber vor jeder Fahrt stellt das niemand zuverlaessig um. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-064,Stationskoordination,72,3,Das Verhalten sollte sich automatisch an die Umgebung anpassen; manuelle Profile werden vergessen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-065,Medizingeraete-Service,120,3,"Die Befestigung am Wagen haelt, aber der Sensor muss vor Abdeckung geschuetzt werden. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-066,Pflegefachkraft,36,2,"Ein staendiges Piepen wird im Alltag ausgeblendet, auch wenn es gut gemeint ist."
+SYN-CAR-067,Servicekraft,12,4,Die rote Anzeige ist im Flur aus dem Augenwinkel zu sehen. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-068,Reinigung,72,3,"Nach dem Wischen muss sofort klar sein, ob das System noch aktiv ist. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-069,Stationskoordination,24,2,Ein Fehlalarm neben dem Bett sorgt fuer Unruhe und belastet die Nachtschicht. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-070,Medizingeraete-Service,96,4,"Ein kurzer Selbsttest beim Einschalten wuerde die Uebergabe zwischen Schichten erleichtern. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-071,Pflegefachkraft,12,2,Der Summer ist nachts zu laut. Wir haben das Modul in zwei Zimmern wieder abgenommen.
+SYN-CAR-072,Servicekraft,144,4,Am Tag ist die optische Warnung gut sichtbar und nicht aufdringlich. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-073,Reinigung,48,2,"Wir haben in der App nach einem Ruhemodus gesucht, aber vor jeder Fahrt stellt das niemand zuverlaessig um. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-074,Stationskoordination,72,3,Das Verhalten sollte sich automatisch an die Umgebung anpassen; manuelle Profile werden vergessen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-075,Medizingeraete-Service,12,3,"Die Befestigung am Wagen haelt, aber der Sensor muss vor Abdeckung geschuetzt werden. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-076,Pflegefachkraft,18,2,"Ein staendiges Piepen wird im Alltag ausgeblendet, auch wenn es gut gemeint ist."
+SYN-CAR-077,Servicekraft,48,4,Die rote Anzeige ist im Flur aus dem Augenwinkel zu sehen. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-078,Reinigung,144,3,"Nach dem Wischen muss sofort klar sein, ob das System noch aktiv ist. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-079,Stationskoordination,120,2,Ein Fehlalarm neben dem Bett sorgt fuer Unruhe und belastet die Nachtschicht. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-080,Medizingeraete-Service,72,4,"Ein kurzer Selbsttest beim Einschalten wuerde die Uebergabe zwischen Schichten erleichtern. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-081,Pflegefachkraft,120,2,Der Summer ist nachts zu laut. Wir haben das Modul in zwei Zimmern wieder abgenommen.
+SYN-CAR-082,Servicekraft,120,4,Am Tag ist die optische Warnung gut sichtbar und nicht aufdringlich. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-083,Reinigung,24,2,"Wir haben in der App nach einem Ruhemodus gesucht, aber vor jeder Fahrt stellt das niemand zuverlaessig um. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-084,Stationskoordination,120,3,Das Verhalten sollte sich automatisch an die Umgebung anpassen; manuelle Profile werden vergessen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-085,Medizingeraete-Service,48,3,"Die Befestigung am Wagen haelt, aber der Sensor muss vor Abdeckung geschuetzt werden. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-086,Pflegefachkraft,72,2,"Ein staendiges Piepen wird im Alltag ausgeblendet, auch wenn es gut gemeint ist."
+SYN-CAR-087,Servicekraft,36,4,Die rote Anzeige ist im Flur aus dem Augenwinkel zu sehen. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-088,Reinigung,6,3,"Nach dem Wischen muss sofort klar sein, ob das System noch aktiv ist. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-089,Stationskoordination,36,2,Ein Fehlalarm neben dem Bett sorgt fuer Unruhe und belastet die Nachtschicht. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-090,Medizingeraete-Service,120,4,"Ein kurzer Selbsttest beim Einschalten wuerde die Uebergabe zwischen Schichten erleichtern. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-091,Pflegefachkraft,72,2,Der Summer ist nachts zu laut. Wir haben das Modul in zwei Zimmern wieder abgenommen.
+SYN-CAR-092,Servicekraft,144,4,Am Tag ist die optische Warnung gut sichtbar und nicht aufdringlich. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-093,Reinigung,18,2,"Wir haben in der App nach einem Ruhemodus gesucht, aber vor jeder Fahrt stellt das niemand zuverlaessig um. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-094,Stationskoordination,120,3,Das Verhalten sollte sich automatisch an die Umgebung anpassen; manuelle Profile werden vergessen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-095,Medizingeraete-Service,6,3,"Die Befestigung am Wagen haelt, aber der Sensor muss vor Abdeckung geschuetzt werden. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CAR-096,Pflegefachkraft,144,2,"Ein staendiges Piepen wird im Alltag ausgeblendet, auch wenn es gut gemeint ist."
+SYN-CAR-097,Servicekraft,18,4,Die rote Anzeige ist im Flur aus dem Augenwinkel zu sehen. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CAR-098,Reinigung,120,3,"Nach dem Wischen muss sofort klar sein, ob das System noch aktiv ist. Das wurde im Team mehrfach angesprochen."
+SYN-CAR-099,Stationskoordination,96,2,Ein Fehlalarm neben dem Bett sorgt fuer Unruhe und belastet die Nachtschicht. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CAR-100,Medizingeraete-Service,36,4,"Ein kurzer Selbsttest beim Einschalten wuerde die Uebergabe zwischen Schichten erleichtern. Wir brauchen eine einfache, nachvollziehbare Loesung."
