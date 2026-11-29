@@ -1,0 +1,101 @@
+id,role,tenure_months,rating_1to5,text
+SYN-WOR-001,Montagefachkraft,24,3,"Am Ende der Bank taucht der Wagen aus dem Seitengang auf; die Warnung kam erst, als wir schon gebremst hatten."
+SYN-WOR-002,Werkzeugausgabe,6,2,Der Summer piept bei jedem Metallregal. Nach einer Stunde hoert man nicht mehr hin. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-WOR-003,Instandhaltung,96,2,"Die Sensorhalterung lockert sich, wenn der Wagen ueber die Schwelle an der Werkstatt faehrt. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-004,Schichtleitung,36,4,Die rote und gruene Anzeige ist aus dem Augenwinkel gut zu verstehen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-WOR-005,Sicherheitsbeauftragte,24,3,"Vor jeder Schicht sollte klar sein, ob die Warnung aktiv ist und ob der Sensor sauber ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-006,Montagefachkraft,120,2,Mit Handschuhen ist die manuelle Einstellung im Web-Dashboard zu umstaendlich.
+SYN-WOR-007,Werkzeugausgabe,120,4,"Bei niedriger Geschwindigkeit und freiem Gang ist das Modul hilfreich, ohne den Ablauf zu stoeren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-WOR-008,Instandhaltung,48,3,"Metallteile und Werkzeugkisten loesen manchmal eine Warnung aus, obwohl niemand im Weg ist. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-009,Schichtleitung,120,2,"Der Wagen sollte bei einer Warnung nicht so abrupt stoppen, dass die Ladung verrutscht. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-WOR-010,Sicherheitsbeauftragte,48,4,"Ein kurzer Selbsttest beim Einschalten waere eine gute Ergaenzung. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-011,Montagefachkraft,24,3,"Am Ende der Bank taucht der Wagen aus dem Seitengang auf; die Warnung kam erst, als wir schon gebremst hatten."
+SYN-WOR-012,Werkzeugausgabe,36,2,Der Summer piept bei jedem Metallregal. Nach einer Stunde hoert man nicht mehr hin. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-WOR-013,Instandhaltung,18,2,"Die Sensorhalterung lockert sich, wenn der Wagen ueber die Schwelle an der Werkstatt faehrt. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-014,Schichtleitung,12,4,Die rote und gruene Anzeige ist aus dem Augenwinkel gut zu verstehen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-WOR-015,Sicherheitsbeauftragte,36,3,"Vor jeder Schicht sollte klar sein, ob die Warnung aktiv ist und ob der Sensor sauber ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-016,Montagefachkraft,144,2,Mit Handschuhen ist die manuelle Einstellung im Web-Dashboard zu umstaendlich.
+SYN-WOR-017,Werkzeugausgabe,12,4,"Bei niedriger Geschwindigkeit und freiem Gang ist das Modul hilfreich, ohne den Ablauf zu stoeren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-WOR-018,Instandhaltung,12,3,"Metallteile und Werkzeugkisten loesen manchmal eine Warnung aus, obwohl niemand im Weg ist. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-019,Schichtleitung,96,2,"Der Wagen sollte bei einer Warnung nicht so abrupt stoppen, dass die Ladung verrutscht. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-WOR-020,Sicherheitsbeauftragte,36,4,"Ein kurzer Selbsttest beim Einschalten waere eine gute Ergaenzung. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-021,Montagefachkraft,24,3,"Am Ende der Bank taucht der Wagen aus dem Seitengang auf; die Warnung kam erst, als wir schon gebremst hatten."
+SYN-WOR-022,Werkzeugausgabe,120,2,Der Summer piept bei jedem Metallregal. Nach einer Stunde hoert man nicht mehr hin. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-WOR-023,Instandhaltung,144,2,"Die Sensorhalterung lockert sich, wenn der Wagen ueber die Schwelle an der Werkstatt faehrt. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-024,Schichtleitung,36,4,Die rote und gruene Anzeige ist aus dem Augenwinkel gut zu verstehen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-WOR-025,Sicherheitsbeauftragte,120,3,"Vor jeder Schicht sollte klar sein, ob die Warnung aktiv ist und ob der Sensor sauber ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-026,Montagefachkraft,96,2,Mit Handschuhen ist die manuelle Einstellung im Web-Dashboard zu umstaendlich.
+SYN-WOR-027,Werkzeugausgabe,6,4,"Bei niedriger Geschwindigkeit und freiem Gang ist das Modul hilfreich, ohne den Ablauf zu stoeren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-WOR-028,Instandhaltung,96,3,"Metallteile und Werkzeugkisten loesen manchmal eine Warnung aus, obwohl niemand im Weg ist. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-029,Schichtleitung,48,2,"Der Wagen sollte bei einer Warnung nicht so abrupt stoppen, dass die Ladung verrutscht. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-WOR-030,Sicherheitsbeauftragte,24,4,"Ein kurzer Selbsttest beim Einschalten waere eine gute Ergaenzung. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-031,Montagefachkraft,18,3,"Am Ende der Bank taucht der Wagen aus dem Seitengang auf; die Warnung kam erst, als wir schon gebremst hatten."
+SYN-WOR-032,Werkzeugausgabe,96,2,Der Summer piept bei jedem Metallregal. Nach einer Stunde hoert man nicht mehr hin. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-WOR-033,Instandhaltung,36,2,"Die Sensorhalterung lockert sich, wenn der Wagen ueber die Schwelle an der Werkstatt faehrt. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-034,Schichtleitung,18,4,Die rote und gruene Anzeige ist aus dem Augenwinkel gut zu verstehen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-WOR-035,Sicherheitsbeauftragte,72,3,"Vor jeder Schicht sollte klar sein, ob die Warnung aktiv ist und ob der Sensor sauber ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-036,Montagefachkraft,12,2,Mit Handschuhen ist die manuelle Einstellung im Web-Dashboard zu umstaendlich.
+SYN-WOR-037,Werkzeugausgabe,24,4,"Bei niedriger Geschwindigkeit und freiem Gang ist das Modul hilfreich, ohne den Ablauf zu stoeren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-WOR-038,Instandhaltung,120,3,"Metallteile und Werkzeugkisten loesen manchmal eine Warnung aus, obwohl niemand im Weg ist. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-039,Schichtleitung,24,2,"Der Wagen sollte bei einer Warnung nicht so abrupt stoppen, dass die Ladung verrutscht. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-WOR-040,Sicherheitsbeauftragte,72,4,"Ein kurzer Selbsttest beim Einschalten waere eine gute Ergaenzung. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-041,Montagefachkraft,72,3,"Am Ende der Bank taucht der Wagen aus dem Seitengang auf; die Warnung kam erst, als wir schon gebremst hatten."
+SYN-WOR-042,Werkzeugausgabe,6,2,Der Summer piept bei jedem Metallregal. Nach einer Stunde hoert man nicht mehr hin. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-WOR-043,Instandhaltung,18,2,"Die Sensorhalterung lockert sich, wenn der Wagen ueber die Schwelle an der Werkstatt faehrt. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-044,Schichtleitung,72,4,Die rote und gruene Anzeige ist aus dem Augenwinkel gut zu verstehen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-WOR-045,Sicherheitsbeauftragte,12,3,"Vor jeder Schicht sollte klar sein, ob die Warnung aktiv ist und ob der Sensor sauber ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-046,Montagefachkraft,36,2,Mit Handschuhen ist die manuelle Einstellung im Web-Dashboard zu umstaendlich.
+SYN-WOR-047,Werkzeugausgabe,12,4,"Bei niedriger Geschwindigkeit und freiem Gang ist das Modul hilfreich, ohne den Ablauf zu stoeren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-WOR-048,Instandhaltung,72,3,"Metallteile und Werkzeugkisten loesen manchmal eine Warnung aus, obwohl niemand im Weg ist. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-049,Schichtleitung,144,2,"Der Wagen sollte bei einer Warnung nicht so abrupt stoppen, dass die Ladung verrutscht. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-WOR-050,Sicherheitsbeauftragte,72,4,"Ein kurzer Selbsttest beim Einschalten waere eine gute Ergaenzung. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-051,Montagefachkraft,72,3,"Am Ende der Bank taucht der Wagen aus dem Seitengang auf; die Warnung kam erst, als wir schon gebremst hatten."
+SYN-WOR-052,Werkzeugausgabe,144,2,Der Summer piept bei jedem Metallregal. Nach einer Stunde hoert man nicht mehr hin. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-WOR-053,Instandhaltung,6,2,"Die Sensorhalterung lockert sich, wenn der Wagen ueber die Schwelle an der Werkstatt faehrt. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-054,Schichtleitung,72,4,Die rote und gruene Anzeige ist aus dem Augenwinkel gut zu verstehen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-WOR-055,Sicherheitsbeauftragte,24,3,"Vor jeder Schicht sollte klar sein, ob die Warnung aktiv ist und ob der Sensor sauber ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-056,Montagefachkraft,120,2,Mit Handschuhen ist die manuelle Einstellung im Web-Dashboard zu umstaendlich.
+SYN-WOR-057,Werkzeugausgabe,48,4,"Bei niedriger Geschwindigkeit und freiem Gang ist das Modul hilfreich, ohne den Ablauf zu stoeren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-WOR-058,Instandhaltung,24,3,"Metallteile und Werkzeugkisten loesen manchmal eine Warnung aus, obwohl niemand im Weg ist. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-059,Schichtleitung,144,2,"Der Wagen sollte bei einer Warnung nicht so abrupt stoppen, dass die Ladung verrutscht. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-WOR-060,Sicherheitsbeauftragte,36,4,"Ein kurzer Selbsttest beim Einschalten waere eine gute Ergaenzung. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-061,Montagefachkraft,18,3,"Am Ende der Bank taucht der Wagen aus dem Seitengang auf; die Warnung kam erst, als wir schon gebremst hatten."
+SYN-WOR-062,Werkzeugausgabe,18,2,Der Summer piept bei jedem Metallregal. Nach einer Stunde hoert man nicht mehr hin. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-WOR-063,Instandhaltung,12,2,"Die Sensorhalterung lockert sich, wenn der Wagen ueber die Schwelle an der Werkstatt faehrt. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-064,Schichtleitung,18,4,Die rote und gruene Anzeige ist aus dem Augenwinkel gut zu verstehen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-WOR-065,Sicherheitsbeauftragte,144,3,"Vor jeder Schicht sollte klar sein, ob die Warnung aktiv ist und ob der Sensor sauber ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-066,Montagefachkraft,24,2,Mit Handschuhen ist die manuelle Einstellung im Web-Dashboard zu umstaendlich.
+SYN-WOR-067,Werkzeugausgabe,12,4,"Bei niedriger Geschwindigkeit und freiem Gang ist das Modul hilfreich, ohne den Ablauf zu stoeren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-WOR-068,Instandhaltung,48,3,"Metallteile und Werkzeugkisten loesen manchmal eine Warnung aus, obwohl niemand im Weg ist. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-069,Schichtleitung,48,2,"Der Wagen sollte bei einer Warnung nicht so abrupt stoppen, dass die Ladung verrutscht. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-WOR-070,Sicherheitsbeauftragte,12,4,"Ein kurzer Selbsttest beim Einschalten waere eine gute Ergaenzung. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-071,Montagefachkraft,24,3,"Am Ende der Bank taucht der Wagen aus dem Seitengang auf; die Warnung kam erst, als wir schon gebremst hatten."
+SYN-WOR-072,Werkzeugausgabe,18,2,Der Summer piept bei jedem Metallregal. Nach einer Stunde hoert man nicht mehr hin. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-WOR-073,Instandhaltung,48,2,"Die Sensorhalterung lockert sich, wenn der Wagen ueber die Schwelle an der Werkstatt faehrt. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-074,Schichtleitung,144,4,Die rote und gruene Anzeige ist aus dem Augenwinkel gut zu verstehen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-WOR-075,Sicherheitsbeauftragte,36,3,"Vor jeder Schicht sollte klar sein, ob die Warnung aktiv ist und ob der Sensor sauber ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-076,Montagefachkraft,6,2,Mit Handschuhen ist die manuelle Einstellung im Web-Dashboard zu umstaendlich.
+SYN-WOR-077,Werkzeugausgabe,6,4,"Bei niedriger Geschwindigkeit und freiem Gang ist das Modul hilfreich, ohne den Ablauf zu stoeren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-WOR-078,Instandhaltung,120,3,"Metallteile und Werkzeugkisten loesen manchmal eine Warnung aus, obwohl niemand im Weg ist. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-079,Schichtleitung,120,2,"Der Wagen sollte bei einer Warnung nicht so abrupt stoppen, dass die Ladung verrutscht. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-WOR-080,Sicherheitsbeauftragte,18,4,"Ein kurzer Selbsttest beim Einschalten waere eine gute Ergaenzung. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-081,Montagefachkraft,6,3,"Am Ende der Bank taucht der Wagen aus dem Seitengang auf; die Warnung kam erst, als wir schon gebremst hatten."
+SYN-WOR-082,Werkzeugausgabe,96,2,Der Summer piept bei jedem Metallregal. Nach einer Stunde hoert man nicht mehr hin. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-WOR-083,Instandhaltung,36,2,"Die Sensorhalterung lockert sich, wenn der Wagen ueber die Schwelle an der Werkstatt faehrt. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-084,Schichtleitung,144,4,Die rote und gruene Anzeige ist aus dem Augenwinkel gut zu verstehen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-WOR-085,Sicherheitsbeauftragte,6,3,"Vor jeder Schicht sollte klar sein, ob die Warnung aktiv ist und ob der Sensor sauber ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-086,Montagefachkraft,18,2,Mit Handschuhen ist die manuelle Einstellung im Web-Dashboard zu umstaendlich.
+SYN-WOR-087,Werkzeugausgabe,72,4,"Bei niedriger Geschwindigkeit und freiem Gang ist das Modul hilfreich, ohne den Ablauf zu stoeren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-WOR-088,Instandhaltung,36,3,"Metallteile und Werkzeugkisten loesen manchmal eine Warnung aus, obwohl niemand im Weg ist. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-089,Schichtleitung,6,2,"Der Wagen sollte bei einer Warnung nicht so abrupt stoppen, dass die Ladung verrutscht. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-WOR-090,Sicherheitsbeauftragte,6,4,"Ein kurzer Selbsttest beim Einschalten waere eine gute Ergaenzung. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-091,Montagefachkraft,18,3,"Am Ende der Bank taucht der Wagen aus dem Seitengang auf; die Warnung kam erst, als wir schon gebremst hatten."
+SYN-WOR-092,Werkzeugausgabe,120,2,Der Summer piept bei jedem Metallregal. Nach einer Stunde hoert man nicht mehr hin. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-WOR-093,Instandhaltung,48,2,"Die Sensorhalterung lockert sich, wenn der Wagen ueber die Schwelle an der Werkstatt faehrt. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-094,Schichtleitung,96,4,Die rote und gruene Anzeige ist aus dem Augenwinkel gut zu verstehen. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-WOR-095,Sicherheitsbeauftragte,144,3,"Vor jeder Schicht sollte klar sein, ob die Warnung aktiv ist und ob der Sensor sauber ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-WOR-096,Montagefachkraft,36,2,Mit Handschuhen ist die manuelle Einstellung im Web-Dashboard zu umstaendlich.
+SYN-WOR-097,Werkzeugausgabe,48,4,"Bei niedriger Geschwindigkeit und freiem Gang ist das Modul hilfreich, ohne den Ablauf zu stoeren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-WOR-098,Instandhaltung,36,3,"Metallteile und Werkzeugkisten loesen manchmal eine Warnung aus, obwohl niemand im Weg ist. Das wurde im Team mehrfach angesprochen."
+SYN-WOR-099,Schichtleitung,12,2,"Der Wagen sollte bei einer Warnung nicht so abrupt stoppen, dass die Ladung verrutscht. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-WOR-100,Sicherheitsbeauftragte,48,4,"Ein kurzer Selbsttest beim Einschalten waere eine gute Ergaenzung. Wir brauchen eine einfache, nachvollziehbare Loesung."
