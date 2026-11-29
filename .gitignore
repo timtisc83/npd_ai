@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+firmware/secrets.h
+.DS_Store
+# Local-only workshop materials: never commit participant/source interview data or the late reveal.
+data/interviews_hospital.md
+data/reality_card.md
+data/private/
