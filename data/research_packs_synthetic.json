@@ -1,0 +1,294 @@
+{
+  "workshop": {
+    "label": "Workshop / tool cart",
+    "roles": [
+      "Werkzeugausgabe",
+      "Montagefachkraft",
+      "Instandhaltung",
+      "Schichtleitung",
+      "Sicherheitsbeauftragte"
+    ],
+    "interviews": [
+      {
+        "id": "SYN-WOR-01",
+        "role": "Werkzeugausgabe",
+        "excerpt": "An der engen Ecke neben der Werkbank kommt der Werkzeugwagen oft gleichzeitig mit jemandem aus dem Seitengang. Man sieht einander erst spaet.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-WOR-02",
+        "role": "Montagefachkraft",
+        "excerpt": "Wenn es den ganzen Tag piept, drehen wir es ab. Eine Anzeige, die man im Augenwinkel sieht, waere hilfreicher.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-WOR-03",
+        "role": "Instandhaltung",
+        "excerpt": "Mit Handschuhen und Werkzeug in der Hand will ich keine kleinen Tasten oder Menues bedienen muessen.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-WOR-04",
+        "role": "Schichtleitung",
+        "excerpt": "Der Wagen wechselt zwischen Werkstatt und Lager. Die Warnung muss auch funktionieren, wenn die Umgebung anders klingt.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-WOR-05",
+        "role": "Sicherheitsbeauftragte",
+        "excerpt": "Ein Stoerungsalarm darf nicht bei jedem Metallgestell losgehen. Sonst glaubt niemand mehr dem Geraet.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-WOR-06",
+        "role": "Werkzeugausgabe",
+        "excerpt": "Nach der Schicht weiss oft niemand, wer die Schwelle am Wagen eingestellt hat. Manuelle Profile sind schwer nachzuhalten.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-WOR-07",
+        "role": "Montagefachkraft",
+        "excerpt": "Wir schieben schwere Teile; wenn der Wagen abrupt stoppt, kann die Last verrutschen.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-WOR-08",
+        "role": "Instandhaltung",
+        "excerpt": "Die Sensoren duerfen nicht an Kleidung oder Materialkisten haengen bleiben.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-WOR-09",
+        "role": "Schichtleitung",
+        "excerpt": "Wir reinigen den Wagen regelmaessig. Steckverbindungen und Gehaeuse muessen das aushalten.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-WOR-10",
+        "role": "Sicherheitsbeauftragte",
+        "excerpt": "Ein sichtbarer Status hilft: bereit, Hindernis erkannt, Sensor pruefen. Aber die Farben muessen eindeutig sein.",
+        "synthetic": true
+      }
+    ],
+    "provenance": "Synthetic fictional workshop practice material; not empirical research."
+  },
+  "logistics": {
+    "label": "Logistics / warehouse",
+    "roles": [
+      "Kommissionierung",
+      "Staplerfahrerin",
+      "Lagerkoordination",
+      "Schichtleitung",
+      "Arbeitsschutz"
+    ],
+    "interviews": [
+      {
+        "id": "SYN-LOG-01",
+        "role": "Kommissionierung",
+        "excerpt": "In der Regalgasse hoert man wegen Staplern und Rolltoren ein akustisches Signal manchmal gar nicht.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-LOG-02",
+        "role": "Staplerfahrerin",
+        "excerpt": "Ein lauter Alarm bei jedem nahen Regal wird schnell ignoriert. Ich brauche ein Signal nur bei einer echten Kollisionsgefahr.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-LOG-03",
+        "role": "Lagerkoordination",
+        "excerpt": "Fussgaenger kommen oft zwischen Paletten hervor. Die Sicht nach vorne ist mit beladenem Wagen eingeschraenkt.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-LOG-04",
+        "role": "Schichtleitung",
+        "excerpt": "Wagen werden von vielen Personen genutzt. Einstellungen duerfen nicht an einer Person oder Schicht haengen.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-LOG-05",
+        "role": "Arbeitsschutz",
+        "excerpt": "In Stoesszeiten stehen Menschen, Paletten und Fahrzeuge dicht zusammen; Fehlalarme kosten Vertrauen.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-LOG-06",
+        "role": "Kommissionierung",
+        "excerpt": "Eine kurze Warnung muss auffallen, aber nicht den ganzen Gang beschallen.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-LOG-07",
+        "role": "Staplerfahrerin",
+        "excerpt": "Wenn die Batterie mitten in der Schicht leer ist, wird das Modul ausgebaut und nicht wieder eingesetzt.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-LOG-08",
+        "role": "Lagerkoordination",
+        "excerpt": "Eine Statusanzeige am Wagen waere gut, wenn man sie auch aus seitlicher Position sieht.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-LOG-09",
+        "role": "Schichtleitung",
+        "excerpt": "Karton, Folie und Schmutz duerfen die Sensoren nicht dauerhaft stoeren.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-LOG-10",
+        "role": "Arbeitsschutz",
+        "excerpt": "Wir brauchen eine einfache Pruefung vor Schichtbeginn, sonst weiss niemand, ob das System aktiv ist.",
+        "synthetic": true
+      }
+    ],
+    "provenance": "Synthetic fictional workshop practice material; not empirical research."
+  },
+  "cleanroom": {
+    "label": "Cleanroom / ESD",
+    "roles": [
+      "Reinraumoperator",
+      "Qualitaet",
+      "ESD-Koordination",
+      "Prozessingenieurin",
+      "Schichtleitung"
+    ],
+    "interviews": [
+      {
+        "id": "SYN-CLE-01",
+        "role": "Reinraumoperator",
+        "excerpt": "In Schutzkleidung ist das Sichtfeld eingeschraenkt. Ein Warnsignal muss ohne Handbedienung erkennbar sein.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CLE-02",
+        "role": "Qualitaet",
+        "excerpt": "Ein zusaetzlicher lauter Summer passt nicht in jeden Reinraumprozess und lenkt bei konzentrierter Arbeit ab.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CLE-03",
+        "role": "ESD-Koordination",
+        "excerpt": "Geraete werden mit festgelegten Mitteln gereinigt. Oeffnungen und lose Kabel sind ein Problem.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CLE-04",
+        "role": "Prozessingenieurin",
+        "excerpt": "Ein Sensor darf nicht unbemerkt auf empfindliche Wafer oder Bauteile zeigen und deren Prozess stoeren.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CLE-05",
+        "role": "Schichtleitung",
+        "excerpt": "ESD-Regeln gelten fuer jedes zusaetzliche Modul und jedes Kabel am Wagen.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CLE-06",
+        "role": "Reinraumoperator",
+        "excerpt": "Wenn Handschuhe an sind, ist eine App-Einstellung vor jeder Fahrt keine realistische Loesung.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CLE-07",
+        "role": "Qualitaet",
+        "excerpt": "Wir brauchen nachvollziehbare Statusanzeigen; mehrdeutige LEDs helfen bei der Uebergabe nicht.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CLE-08",
+        "role": "ESD-Koordination",
+        "excerpt": "Zu viele Fehlalarme fuehren dazu, dass Teams das Modul vor dem Einschleusen abnehmen.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CLE-09",
+        "role": "Prozessingenieurin",
+        "excerpt": "Ein schneller Selbsttest zu Schichtbeginn waere besser als eine lange Einrichtungsroutine.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CLE-10",
+        "role": "Schichtleitung",
+        "excerpt": "Wenn das Modul gereinigt wird, darf es nicht versehentlich seine Konfiguration verlieren.",
+        "synthetic": true
+      }
+    ],
+    "provenance": "Synthetic fictional workshop practice material; not empirical research."
+  },
+  "care": {
+    "label": "Care / service",
+    "roles": [
+      "Pflegefachkraft",
+      "Servicekraft",
+      "Reinigung",
+      "Stationskoordination",
+      "Medizingeraete-Service"
+    ],
+    "interviews": [
+      {
+        "id": "SYN-CAR-01",
+        "role": "Pflegefachkraft",
+        "excerpt": "Nachts ist jedes Piepen viel lauter. Bewohnerinnen und Patienten wachen auf, auch wenn das Signal nur kurz ist.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CAR-02",
+        "role": "Servicekraft",
+        "excerpt": "Niemand stellt vor jeder Fahrt im Web-Dashboard den Ruhemodus um. Das wird im Alltag vergessen.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CAR-03",
+        "role": "Reinigung",
+        "excerpt": "In engen Zimmern stehen Bett, Wagen und Besuchende dicht zusammen; die Situation aendert sich schnell.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CAR-04",
+        "role": "Stationskoordination",
+        "excerpt": "Wenn ein Warnsignal staendig kommt, schalten Kolleginnen es ab oder nehmen das Geraet vom Wagen.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CAR-05",
+        "role": "Medizingeraete-Service",
+        "excerpt": "Ein optischer Hinweis waere gut, wenn er ohne direktes Hinschauen im Arbeitsfluss erkennbar ist.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CAR-06",
+        "role": "Pflegefachkraft",
+        "excerpt": "Wagen werden zwischen Teams weitergegeben. Eine komplizierte Einrichtung wird nicht sauber uebertragen.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CAR-07",
+        "role": "Servicekraft",
+        "excerpt": "Ein abruptes Stoppen kann bei einem beladenen Wagen selbst ein Risiko werden.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CAR-08",
+        "role": "Reinigung",
+        "excerpt": "Wir koennen nicht noch ein Geraet mit eigener App und Passwort im Stationsalltag pflegen.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CAR-09",
+        "role": "Stationskoordination",
+        "excerpt": "Es muss sofort klar sein, ob die Abstandsmessung aktiv ist oder ob der Sensor verdeckt wurde.",
+        "synthetic": true
+      },
+      {
+        "id": "SYN-CAR-10",
+        "role": "Medizingeraete-Service",
+        "excerpt": "Eine automatische Anpassung an die Umgebung waere besser als eine Einstellung, die man bei jeder Schicht manuell aendert.",
+        "synthetic": true
+      }
+    ],
+    "provenance": "Synthetic fictional workshop practice material; not empirical research."
+  }
+}
