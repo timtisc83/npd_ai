@@ -1,0 +1,101 @@
+id,role,tenure_months,rating_1to5,text
+SYN-CLE-001,Reinraumoperator,36,3,"Mit Schutzbrille sehe ich die kleine LED erst, wenn ich direkt auf den Wagen schaue."
+SYN-CLE-002,Qualitaet,96,2,Ein zusaetzlicher Summer ist in unserem Prozess zu stoerend und wurde schnell abgedeckt. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CLE-003,ESD-Koordination,120,2,Die Kabelbefestigung muss ESD-konform sein; die aktuelle provisorische Loesung ist nicht freigegeben. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-004,Prozessingenieurin,72,4,"Der Status waere hilfreich, wenn er auch durch die Schutzkleidung klar erkennbar ist. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-CLE-005,Schichtleitung,72,3,"Vor dem Einbringen in den Bereich fehlt eine schnelle Pruefung, ob der Sensor aktiv ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-006,Reinraumoperator,72,2,Mit Handschuhen ist die Web-Konfiguration zu fummelig. Wir wollen nicht fuer jede Fahrt ein Profil waehlen.
+SYN-CLE-007,Qualitaet,36,4,"Wenn das Gehaeuse glatt und wischbar ist, laesst es sich in die Reinigung integrieren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-CLE-008,ESD-Koordination,36,3,Fehlalarme an Prozessmaterial kosten Vertrauen und koennen den Materialfluss unterbrechen. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-009,Prozessingenieurin,48,2,Die Statusanzeige ist nach der Reinigung manchmal nicht mehr eindeutig. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CLE-010,Schichtleitung,18,4,"Ein automatischer Umgebungsmodus koennte manuelle Schritte vermeiden, wenn er nachvollziehbar bleibt. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-011,Reinraumoperator,96,3,"Mit Schutzbrille sehe ich die kleine LED erst, wenn ich direkt auf den Wagen schaue."
+SYN-CLE-012,Qualitaet,24,2,Ein zusaetzlicher Summer ist in unserem Prozess zu stoerend und wurde schnell abgedeckt. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CLE-013,ESD-Koordination,96,2,Die Kabelbefestigung muss ESD-konform sein; die aktuelle provisorische Loesung ist nicht freigegeben. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-014,Prozessingenieurin,72,4,"Der Status waere hilfreich, wenn er auch durch die Schutzkleidung klar erkennbar ist. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-CLE-015,Schichtleitung,144,3,"Vor dem Einbringen in den Bereich fehlt eine schnelle Pruefung, ob der Sensor aktiv ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-016,Reinraumoperator,72,2,Mit Handschuhen ist die Web-Konfiguration zu fummelig. Wir wollen nicht fuer jede Fahrt ein Profil waehlen.
+SYN-CLE-017,Qualitaet,6,4,"Wenn das Gehaeuse glatt und wischbar ist, laesst es sich in die Reinigung integrieren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-CLE-018,ESD-Koordination,120,3,Fehlalarme an Prozessmaterial kosten Vertrauen und koennen den Materialfluss unterbrechen. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-019,Prozessingenieurin,72,2,Die Statusanzeige ist nach der Reinigung manchmal nicht mehr eindeutig. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CLE-020,Schichtleitung,48,4,"Ein automatischer Umgebungsmodus koennte manuelle Schritte vermeiden, wenn er nachvollziehbar bleibt. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-021,Reinraumoperator,96,3,"Mit Schutzbrille sehe ich die kleine LED erst, wenn ich direkt auf den Wagen schaue."
+SYN-CLE-022,Qualitaet,24,2,Ein zusaetzlicher Summer ist in unserem Prozess zu stoerend und wurde schnell abgedeckt. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CLE-023,ESD-Koordination,6,2,Die Kabelbefestigung muss ESD-konform sein; die aktuelle provisorische Loesung ist nicht freigegeben. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-024,Prozessingenieurin,18,4,"Der Status waere hilfreich, wenn er auch durch die Schutzkleidung klar erkennbar ist. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-CLE-025,Schichtleitung,72,3,"Vor dem Einbringen in den Bereich fehlt eine schnelle Pruefung, ob der Sensor aktiv ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-026,Reinraumoperator,48,2,Mit Handschuhen ist die Web-Konfiguration zu fummelig. Wir wollen nicht fuer jede Fahrt ein Profil waehlen.
+SYN-CLE-027,Qualitaet,24,4,"Wenn das Gehaeuse glatt und wischbar ist, laesst es sich in die Reinigung integrieren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-CLE-028,ESD-Koordination,120,3,Fehlalarme an Prozessmaterial kosten Vertrauen und koennen den Materialfluss unterbrechen. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-029,Prozessingenieurin,18,2,Die Statusanzeige ist nach der Reinigung manchmal nicht mehr eindeutig. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CLE-030,Schichtleitung,36,4,"Ein automatischer Umgebungsmodus koennte manuelle Schritte vermeiden, wenn er nachvollziehbar bleibt. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-031,Reinraumoperator,144,3,"Mit Schutzbrille sehe ich die kleine LED erst, wenn ich direkt auf den Wagen schaue."
+SYN-CLE-032,Qualitaet,36,2,Ein zusaetzlicher Summer ist in unserem Prozess zu stoerend und wurde schnell abgedeckt. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CLE-033,ESD-Koordination,96,2,Die Kabelbefestigung muss ESD-konform sein; die aktuelle provisorische Loesung ist nicht freigegeben. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-034,Prozessingenieurin,24,4,"Der Status waere hilfreich, wenn er auch durch die Schutzkleidung klar erkennbar ist. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-CLE-035,Schichtleitung,96,3,"Vor dem Einbringen in den Bereich fehlt eine schnelle Pruefung, ob der Sensor aktiv ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-036,Reinraumoperator,18,2,Mit Handschuhen ist die Web-Konfiguration zu fummelig. Wir wollen nicht fuer jede Fahrt ein Profil waehlen.
+SYN-CLE-037,Qualitaet,120,4,"Wenn das Gehaeuse glatt und wischbar ist, laesst es sich in die Reinigung integrieren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-CLE-038,ESD-Koordination,18,3,Fehlalarme an Prozessmaterial kosten Vertrauen und koennen den Materialfluss unterbrechen. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-039,Prozessingenieurin,36,2,Die Statusanzeige ist nach der Reinigung manchmal nicht mehr eindeutig. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CLE-040,Schichtleitung,36,4,"Ein automatischer Umgebungsmodus koennte manuelle Schritte vermeiden, wenn er nachvollziehbar bleibt. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-041,Reinraumoperator,120,3,"Mit Schutzbrille sehe ich die kleine LED erst, wenn ich direkt auf den Wagen schaue."
+SYN-CLE-042,Qualitaet,12,2,Ein zusaetzlicher Summer ist in unserem Prozess zu stoerend und wurde schnell abgedeckt. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CLE-043,ESD-Koordination,12,2,Die Kabelbefestigung muss ESD-konform sein; die aktuelle provisorische Loesung ist nicht freigegeben. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-044,Prozessingenieurin,6,4,"Der Status waere hilfreich, wenn er auch durch die Schutzkleidung klar erkennbar ist. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-CLE-045,Schichtleitung,144,3,"Vor dem Einbringen in den Bereich fehlt eine schnelle Pruefung, ob der Sensor aktiv ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-046,Reinraumoperator,12,2,Mit Handschuhen ist die Web-Konfiguration zu fummelig. Wir wollen nicht fuer jede Fahrt ein Profil waehlen.
+SYN-CLE-047,Qualitaet,144,4,"Wenn das Gehaeuse glatt und wischbar ist, laesst es sich in die Reinigung integrieren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-CLE-048,ESD-Koordination,72,3,Fehlalarme an Prozessmaterial kosten Vertrauen und koennen den Materialfluss unterbrechen. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-049,Prozessingenieurin,72,2,Die Statusanzeige ist nach der Reinigung manchmal nicht mehr eindeutig. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CLE-050,Schichtleitung,48,4,"Ein automatischer Umgebungsmodus koennte manuelle Schritte vermeiden, wenn er nachvollziehbar bleibt. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-051,Reinraumoperator,72,3,"Mit Schutzbrille sehe ich die kleine LED erst, wenn ich direkt auf den Wagen schaue."
+SYN-CLE-052,Qualitaet,72,2,Ein zusaetzlicher Summer ist in unserem Prozess zu stoerend und wurde schnell abgedeckt. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CLE-053,ESD-Koordination,120,2,Die Kabelbefestigung muss ESD-konform sein; die aktuelle provisorische Loesung ist nicht freigegeben. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-054,Prozessingenieurin,120,4,"Der Status waere hilfreich, wenn er auch durch die Schutzkleidung klar erkennbar ist. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-CLE-055,Schichtleitung,48,3,"Vor dem Einbringen in den Bereich fehlt eine schnelle Pruefung, ob der Sensor aktiv ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-056,Reinraumoperator,96,2,Mit Handschuhen ist die Web-Konfiguration zu fummelig. Wir wollen nicht fuer jede Fahrt ein Profil waehlen.
+SYN-CLE-057,Qualitaet,36,4,"Wenn das Gehaeuse glatt und wischbar ist, laesst es sich in die Reinigung integrieren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-CLE-058,ESD-Koordination,96,3,Fehlalarme an Prozessmaterial kosten Vertrauen und koennen den Materialfluss unterbrechen. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-059,Prozessingenieurin,18,2,Die Statusanzeige ist nach der Reinigung manchmal nicht mehr eindeutig. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CLE-060,Schichtleitung,36,4,"Ein automatischer Umgebungsmodus koennte manuelle Schritte vermeiden, wenn er nachvollziehbar bleibt. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-061,Reinraumoperator,48,3,"Mit Schutzbrille sehe ich die kleine LED erst, wenn ich direkt auf den Wagen schaue."
+SYN-CLE-062,Qualitaet,18,2,Ein zusaetzlicher Summer ist in unserem Prozess zu stoerend und wurde schnell abgedeckt. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CLE-063,ESD-Koordination,24,2,Die Kabelbefestigung muss ESD-konform sein; die aktuelle provisorische Loesung ist nicht freigegeben. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-064,Prozessingenieurin,96,4,"Der Status waere hilfreich, wenn er auch durch die Schutzkleidung klar erkennbar ist. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-CLE-065,Schichtleitung,12,3,"Vor dem Einbringen in den Bereich fehlt eine schnelle Pruefung, ob der Sensor aktiv ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-066,Reinraumoperator,48,2,Mit Handschuhen ist die Web-Konfiguration zu fummelig. Wir wollen nicht fuer jede Fahrt ein Profil waehlen.
+SYN-CLE-067,Qualitaet,144,4,"Wenn das Gehaeuse glatt und wischbar ist, laesst es sich in die Reinigung integrieren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-CLE-068,ESD-Koordination,36,3,Fehlalarme an Prozessmaterial kosten Vertrauen und koennen den Materialfluss unterbrechen. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-069,Prozessingenieurin,24,2,Die Statusanzeige ist nach der Reinigung manchmal nicht mehr eindeutig. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CLE-070,Schichtleitung,120,4,"Ein automatischer Umgebungsmodus koennte manuelle Schritte vermeiden, wenn er nachvollziehbar bleibt. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-071,Reinraumoperator,12,3,"Mit Schutzbrille sehe ich die kleine LED erst, wenn ich direkt auf den Wagen schaue."
+SYN-CLE-072,Qualitaet,120,2,Ein zusaetzlicher Summer ist in unserem Prozess zu stoerend und wurde schnell abgedeckt. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CLE-073,ESD-Koordination,144,2,Die Kabelbefestigung muss ESD-konform sein; die aktuelle provisorische Loesung ist nicht freigegeben. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-074,Prozessingenieurin,12,4,"Der Status waere hilfreich, wenn er auch durch die Schutzkleidung klar erkennbar ist. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-CLE-075,Schichtleitung,6,3,"Vor dem Einbringen in den Bereich fehlt eine schnelle Pruefung, ob der Sensor aktiv ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-076,Reinraumoperator,120,2,Mit Handschuhen ist die Web-Konfiguration zu fummelig. Wir wollen nicht fuer jede Fahrt ein Profil waehlen.
+SYN-CLE-077,Qualitaet,120,4,"Wenn das Gehaeuse glatt und wischbar ist, laesst es sich in die Reinigung integrieren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-CLE-078,ESD-Koordination,144,3,Fehlalarme an Prozessmaterial kosten Vertrauen und koennen den Materialfluss unterbrechen. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-079,Prozessingenieurin,48,2,Die Statusanzeige ist nach der Reinigung manchmal nicht mehr eindeutig. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CLE-080,Schichtleitung,144,4,"Ein automatischer Umgebungsmodus koennte manuelle Schritte vermeiden, wenn er nachvollziehbar bleibt. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-081,Reinraumoperator,72,3,"Mit Schutzbrille sehe ich die kleine LED erst, wenn ich direkt auf den Wagen schaue."
+SYN-CLE-082,Qualitaet,36,2,Ein zusaetzlicher Summer ist in unserem Prozess zu stoerend und wurde schnell abgedeckt. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CLE-083,ESD-Koordination,96,2,Die Kabelbefestigung muss ESD-konform sein; die aktuelle provisorische Loesung ist nicht freigegeben. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-084,Prozessingenieurin,18,4,"Der Status waere hilfreich, wenn er auch durch die Schutzkleidung klar erkennbar ist. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-CLE-085,Schichtleitung,120,3,"Vor dem Einbringen in den Bereich fehlt eine schnelle Pruefung, ob der Sensor aktiv ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-086,Reinraumoperator,24,2,Mit Handschuhen ist die Web-Konfiguration zu fummelig. Wir wollen nicht fuer jede Fahrt ein Profil waehlen.
+SYN-CLE-087,Qualitaet,96,4,"Wenn das Gehaeuse glatt und wischbar ist, laesst es sich in die Reinigung integrieren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-CLE-088,ESD-Koordination,24,3,Fehlalarme an Prozessmaterial kosten Vertrauen und koennen den Materialfluss unterbrechen. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-089,Prozessingenieurin,96,2,Die Statusanzeige ist nach der Reinigung manchmal nicht mehr eindeutig. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CLE-090,Schichtleitung,72,4,"Ein automatischer Umgebungsmodus koennte manuelle Schritte vermeiden, wenn er nachvollziehbar bleibt. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-091,Reinraumoperator,72,3,"Mit Schutzbrille sehe ich die kleine LED erst, wenn ich direkt auf den Wagen schaue."
+SYN-CLE-092,Qualitaet,72,2,Ein zusaetzlicher Summer ist in unserem Prozess zu stoerend und wurde schnell abgedeckt. Im Alltag faellt das besonders bei der Uebergabe auf.
+SYN-CLE-093,ESD-Koordination,24,2,Die Kabelbefestigung muss ESD-konform sein; die aktuelle provisorische Loesung ist nicht freigegeben. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-094,Prozessingenieurin,36,4,"Der Status waere hilfreich, wenn er auch durch die Schutzkleidung klar erkennbar ist. Nach einer laengeren Schicht ist es noch deutlicher."
+SYN-CLE-095,Schichtleitung,96,3,"Vor dem Einbringen in den Bereich fehlt eine schnelle Pruefung, ob der Sensor aktiv ist. Wir brauchen eine einfache, nachvollziehbare Loesung."
+SYN-CLE-096,Reinraumoperator,72,2,Mit Handschuhen ist die Web-Konfiguration zu fummelig. Wir wollen nicht fuer jede Fahrt ein Profil waehlen.
+SYN-CLE-097,Qualitaet,18,4,"Wenn das Gehaeuse glatt und wischbar ist, laesst es sich in die Reinigung integrieren. Im Alltag faellt das besonders bei der Uebergabe auf."
+SYN-CLE-098,ESD-Koordination,36,3,Fehlalarme an Prozessmaterial kosten Vertrauen und koennen den Materialfluss unterbrechen. Das wurde im Team mehrfach angesprochen.
+SYN-CLE-099,Prozessingenieurin,72,2,Die Statusanzeige ist nach der Reinigung manchmal nicht mehr eindeutig. Nach einer laengeren Schicht ist es noch deutlicher.
+SYN-CLE-100,Schichtleitung,12,4,"Ein automatischer Umgebungsmodus koennte manuelle Schritte vermeiden, wenn er nachvollziehbar bleibt. Wir brauchen eine einfache, nachvollziehbare Loesung."
