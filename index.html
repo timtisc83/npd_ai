@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1A1A2E">
+  <title>NPD AI | Proximity Guard</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="/" aria-label="NPD AI home"><span class="brand-mark">PG</span><span><strong>NPD AI</strong><small>Proximity Guard workshop</small></span></a>
+    <div class="bar-spacer"></div>
+    <span id="connection-status" class="pill off" role="status">Connecting</span>
+    <button id="language-toggle" class="button sec small-button" type="button" aria-label="Switch language">DE / EN</button>
+  </header>
+  <main id="app" aria-live="polite"><div class="loading-state">Loading workshop...</div></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
